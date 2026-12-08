@@ -1,7 +1,7 @@
 {
   "versionCode": 3,
   "versionName": "1.0.2",
-  "apkUrl": "  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/ota/version.json/app-release.apk",",
+  "apkUrl": "  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/ota/version.json/app-release.apk",
   "changelog": "• تحسينات إضافية في التطبيق.\n• فصل ملخصات العملات وعرض كل عملة بشكل مستقل.",
   "forceUpdate": false
 }
