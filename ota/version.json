@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.7/app-release.apk",
-  "changelog": "• إصلاح انهيار التطبيق عند الضغط على «إرفاق إيصال».\n• إضافة خيار واضح بين «صورة من المعرض» و«ملف PDF أو مستند» مع حماية كاملة وبدائل تلقائية لجميع الأجهزة.\n• تحسين التعرّف على نوع الملف المرفق واستقرار اختيار الإيصالات.",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.8/app-release.apk",
+  "changelog": "• إصلاح مشكلة تعذّر فتح المعرض ومدير الملفات عند إرفاق الإيصالات.\n• تحسين استقرار اختيار الصور وملفات PDF على الأجهزة الحديثة.",
   "forceUpdate": false
 }
