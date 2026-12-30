@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.11/app-release.apk",
-  "changelog": "• إصلاح عدم ظهور إشعار التحديث التلقائي عند فتح التطبيق، ليعمل الفحص فوراً عند الدخول.\n• تحسين استقرار معالجة فحص التحديثات.",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.12/app-release.apk",
+  "changelog": "• إظهار التاريخ والوقت بصيغة 24 ساعة واسم الحساب/المحاسب الذي سجّل العملية داخل بطاقة العمليات المالية.\n• عرض شارتَي التاريخ والوقت واسم مسجِّل العملية داخل نافذة تفاصيل وتعديل العملية.",
   "forceUpdate": false
 }
