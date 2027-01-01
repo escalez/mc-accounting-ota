@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.13/app-release.apk",
-  "changelog": "• دعم تعدد العملات داخل الحساب الواحد وعرض أرصدة كل عملة.\n• إضافة نوع عملية «صرف عملة» مع سعر الصرف والمبلغ المستلم التلقائي.\n• اختيار العملة في العمليات المالية والعمليات المتكررة.\n• دعم العمليات الحسابية المباشرة في حقل المبلغ (مثل 5000+2500).\n• عرض تفاصيل التدقيق (التاريخ والوقت واسم ونوع المسجّل) في الديون والعمليات.\n• إصلاح تعليق إشعار إضافة الفئات والعمليات والتنقل بين الأقسام.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/escalez/mc-accounting-ota/releases/download/v1.0.14/app-release.apk",
+  "changelog": "إصلاح خطأ غير متوقع عند تحميل بيانات الرئيسية والصناديق مع الحسابات متعددة العملات.",
   "forceUpdate": false
 }
